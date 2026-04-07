@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "debog-yourself": {
+      "source": "hexbee/hello-skills",
+      "sourceType": "github",
+      "computedHash": "78c63bb87078eedaddd9f94cf92343ec7193d7d5c1f423d16a9e087f11299d9b"
+    }
+  }
+}
